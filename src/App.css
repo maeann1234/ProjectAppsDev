@@ -1,0 +1,44 @@
+.App {
+  font-family: sans-serif;
+  padding: 2rem;
+  text-align: center;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.card {
+  width: 200px;
+  padding: 1rem;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+}
+
+.price {
+  font-weight: bold;
+  color: #28a745;
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+button {
+  margin-top: 10px;
+  padding: 0.5rem 1rem;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
